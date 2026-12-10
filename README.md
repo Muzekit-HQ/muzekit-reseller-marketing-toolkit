@@ -4,7 +4,7 @@ Give your resellers, dealers or franchisees marketing they can brand themselves.
 
 **[Try the Muzekit demo](https://muzekit.com/demo?utm_source=github&utm_medium=starter&utm_campaign=muzekit-reseller-marketing-toolkit)**
 
-[![Watch the 90 second walkthrough](.github/images/walkthrough-poster.webp)](https://github.com/Muzekit-HQ/muzekit-reseller-marketing-toolkit/raw/main/.github/media/walkthrough.mp4)
+[![Watch the 90 second walkthrough](.github/images/walkthrough-poster.webp)](https://muzekit.com/videos/reseller-marketing-toolkit-walkthrough.mp4)
 
 This starter is a small React app (Vite and Express) built around an invented clothing supplier, Acme Workwear, and one signed-in reseller. It has two pages, one for each side, with a switch in the header to move between them: **Clients**, the reseller toolkit at `/`, and **Team**, the supplier's marketing team at `/team`. The [Muzekit](https://muzekit.com) editor opens over either page. Copy it, or copy the parts you need into your own app. Browse [all starters](https://github.com/Muzekit-HQ/muzekit-starters) or read the [docs](https://muzekit.com/docs).
 
