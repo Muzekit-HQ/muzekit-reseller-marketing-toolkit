@@ -1,0 +1,26 @@
+{
+  "name": "muzekit-reseller-marketing-toolkit",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently -n api,web -c blue,green \"node --watch server/index.mjs\" \"vite\"",
+    "import-templates": "node scripts/import-templates.mjs",
+    "make-products": "node scripts/make-products.mjs",
+    "build": "vite build",
+    "start": "node server/index.mjs",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20.12"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "concurrently": "^9.1.2",
+    "vite": "^6.0.3"
+  }
+}

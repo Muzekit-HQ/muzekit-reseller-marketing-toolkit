@@ -1,0 +1,19 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "Muzekit Reseller Marketing Toolkit",
+  "description": "Reseller marketing toolkit starter: your team makes templates in Muzekit's white-label editor, resellers brand them with your products and their own logo, then download.",
+  "excludeFolders": [
+    ".github",
+    "node_modules",
+    "dist",
+    "public/products"
+  ],
+  "rules": [
+    "Open sessions on the server: POST https://api.muzekit.com/v1/sessions with Authorization: Bearer MUZEKIT_SECRET_KEY, then return { client_secret } to the page.",
+    "Never expose the secret key in browser code, a public env variable, a URL or the repo.",
+    "Resellers get mode: \"fill\" sessions with their own stable user.id and a template; only the fields you marked change.",
+    "Your team gets team sessions ({ team: true } or { team: { email } }, plus template): they sign in in the editor with a code and their saves change the template. Turn on team sign-in under Settings first.",
+    "Fill a design from your page with editor.setParameters({ key: value }); answer Replace image with assetPicker.image(ask), where ask.key names the field.",
+    "Images put into a design must be public https addresses: Muzekit fetches them for previews and downloads."
+  ]
+}
